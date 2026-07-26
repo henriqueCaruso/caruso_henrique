@@ -2,17 +2,17 @@ import React from 'react';
 
 interface BadgeProps {
   children: React.ReactNode;
-  variant?: 'blue' | 'emerald' | 'slate' | 'amber' | 'purple';
+  variant?: 'blue' | 'emerald' | 'slate' | 'amber' | 'neutral';
   size?: 'sm' | 'md';
 }
 
 export const Badge: React.FC<BadgeProps> = ({ children, variant = 'slate', size = 'sm' }) => {
   const variantStyles = {
-    blue: 'bg-blue-950/60 text-blue-300 border-blue-800/60',
-    emerald: 'bg-emerald-950/60 text-emerald-300 border-emerald-800/60',
-    slate: 'bg-slate-800/80 text-slate-300 border-slate-700/60',
-    amber: 'bg-amber-950/60 text-amber-300 border-amber-800/60',
-    purple: 'bg-purple-950/60 text-purple-300 border-purple-800/60',
+    blue: 'bg-slate-800/90 text-blue-300 border-slate-700/60',
+    emerald: 'bg-slate-800/90 text-emerald-300 border-slate-700/60',
+    slate: 'bg-slate-800/60 text-slate-300 border-slate-700/50',
+    amber: 'bg-slate-800/90 text-amber-300 border-slate-700/60',
+    neutral: 'bg-slate-800/40 text-slate-400 border-slate-700/30',
   };
 
   const sizeStyles = {
@@ -22,7 +22,7 @@ export const Badge: React.FC<BadgeProps> = ({ children, variant = 'slate', size 
 
   return (
     <span
-      className={`inline-flex items-center font-medium rounded-md border whitespace-nowrap tracking-tight ${variantStyles[variant]} ${sizeStyles[size]}`}
+      className={`inline-flex items-center font-mono font-medium rounded border whitespace-nowrap tracking-tight ${variantStyles[variant]} ${sizeStyles[size]}`}
     >
       {children}
     </span>
