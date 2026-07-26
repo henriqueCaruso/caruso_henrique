@@ -1,0 +1,744 @@
+{
+  "name": "Henrique Caruso",
+  "headline": {
+    "en": "Artificial Intelligence Analyst | Process Automation and Systems Integration | Python, APIs and Applied AI",
+    "pt": "Analista de Inteligência Artificial | Automação de Processos e Integração de Sistemas | Python, APIs e IA Aplicada"
+  },
+  "summary": {
+    "en": "Artificial Intelligence Analyst with a background in systems integration, software quality and enterprise process automation. Develops and supports applied AI solutions for order operations, connecting emails, documents, B2B portals, APIs, databases, ERPs and internal systems. Experienced with Python, JavaScript, SQL, XML, JSON, SOAP, REST, SAP Integration Suite, SAP Concur, Dell Boomi, Ariba and Coupa. At SAP, contributed to the migration and quality assurance of more than 1,000 integrations involving SAP Concur, Oracle NetSuite, Dell Boomi and SAP BTP. Combines technical execution, business understanding and production experience to deliver reliable, documented and reusable solutions.",
+    "pt": "Analista de Inteligência Artificial com experiência em integração de sistemas, qualidade de software e automação de processos corporativos. Atua no desenvolvimento e sustentação de soluções de IA aplicada para operações de pedidos, conectando e-mails, documentos, portais B2B, APIs, bancos de dados, ERPs e sistemas internos. Possui experiência com Python, JavaScript, SQL, XML, JSON, SOAP, REST, SAP Integration Suite, SAP Concur, Dell Boomi, Ariba e Coupa. Na SAP, participou da migração e garantia de qualidade de mais de 1.000 integrações envolvendo SAP Concur, Oracle NetSuite, Dell Boomi e SAP BTP. Combina execução técnica, entendimento de negócio e experiência em produção para desenvolver soluções confiáveis, documentadas e reutilizáveis."
+  },
+  "shortIntro": {
+    "en": "Systems integration & process automation specialist focused on applied AI for corporate order operations and enterprise systems.",
+    "pt": "Especialista em integração de sistemas e automação de processos focado em IA aplicada para operações de pedidos corporativos e sistemas empresariais."
+  },
+  "contact": {
+    "email": "henrique.caruso.placeholder@example.com",
+    "location": {
+      "en": "Novo Hamburgo, Rio Grande do Sul, Brazil",
+      "pt": "Novo Hamburgo, Rio Grande do Sul, Brasil"
+    },
+    "github": "https://github.com/henriquecaruso-placeholder",
+    "linkedin": "https://linkedin.com/in/henriquecaruso-placeholder",
+    "website": "https://careerevidence.org",
+    "isPlaceholderNote": "Contact details are placeholder URLs for privacy. Update in Local Studio or profile.json."
+  },
+  "targetRoles": {
+    "en": [
+      "Artificial Intelligence Analyst",
+      "Systems Integration Specialist",
+      "Process Automation Engineer"
+    ],
+    "pt": [
+      "Analista de Inteligência Artificial",
+      "Especialista em Integração de Sistemas",
+      "Engenheiro de Automação de Processos"
+    ]
+  },
+  "experiences": [
+    {
+      "id": "exp-brsupply-ai",
+      "company": "BR Supply",
+      "role": {
+        "en": "Artificial Intelligence Analyst",
+        "pt": "Analista de Inteligência Artificial"
+      },
+      "period": {
+        "en": "Present",
+        "pt": "Atual"
+      },
+      "location": {
+        "en": "Novo Hamburgo, RS, Brazil",
+        "pt": "Novo Hamburgo, RS, Brasil"
+      },
+      "summary": {
+        "en": "Develops and supports applied AI solutions for corporate order operations, connecting unstructured incoming communications with core systems.",
+        "pt": "Desenvolve e sustenta soluções de IA aplicada para operações de pedidos corporativos, conectando comunicações não estruturadas com sistemas centrais."
+      },
+      "responsibilities": {
+        "en": [
+          "Applied AI solutions for corporate order operations",
+          "Process automation involving emails, PDFs, spreadsheets and B2B portals",
+          "Integration with APIs, databases, ERPs and internal systems",
+          "Python, JavaScript and SQL development",
+          "Production incident investigation and root-cause analysis",
+          "Testing, deployment, monitoring and technical documentation",
+          "Collaboration with commercial, operational and development teams"
+        ],
+        "pt": [
+          "Soluções de IA aplicada para operações de pedidos corporativos",
+          "Automação de processos envolvendo e-mails, PDFs, planilhas e portais B2B",
+          "Integração com APIs, bancos de dados, ERPs e sistemas internos",
+          "Desenvolvimento em Python, JavaScript e SQL",
+          "Investigação de incidentes em produção e análise de causa raiz",
+          "Testes, implantação, monitoramento e documentação técnica",
+          "Colaboração com equipes comerciais, operacionais e de desenvolvimento"
+        ]
+      },
+      "technologies": [
+        "Python",
+        "Applied AI",
+        "JavaScript",
+        "SQL",
+        "APIs",
+        "B2B Portals",
+        "Process Automation"
+      ],
+      "evidenceIds": [
+        "evi-ai-orders",
+        "evi-python-automation"
+      ],
+      "isCurrent": true
+    },
+    {
+      "id": "exp-sap-qa",
+      "company": "SAP",
+      "role": {
+        "en": "Integration Quality Assurance Specialist",
+        "pt": "Especialista em Garantia de Qualidade de Integração"
+      },
+      "period": {
+        "en": "Previous Role",
+        "pt": "Cargo Anterior"
+      },
+      "location": {
+        "en": "Global / Remote",
+        "pt": "Global / Remoto"
+      },
+      "summary": {
+        "en": "Contributed to a major global migration project involving over 1,000 integrations across enterprise cloud systems.",
+        "pt": "Contribuiu para um grande projeto de migração global envolvendo mais de 1.000 integrações entre sistemas corporativos na nuvem."
+      },
+      "responsibilities": {
+        "en": [
+          "Participated in a global migration involving more than 1,000 integrations",
+          "Worked with SAP Concur, Oracle NetSuite, Dell Boomi and SAP BTP",
+          "Analyzed integration errors and migration quality",
+          "Collaborated with global integration and support teams",
+          "Created Python and Excel automations",
+          "Monitored production operations",
+          "Supported documentation and training",
+          "Worked with ETL and SAP Integration Suite"
+        ],
+        "pt": [
+          "Participou de uma migração global envolvendo mais de 1.000 integrações",
+          "Atuou com SAP Concur, Oracle NetSuite, Dell Boomi e SAP BTP",
+          "Analisou erros de integração e qualidade da migração",
+          "Colaborou com equipes globais de integração e suporte",
+          "Criou automações em Python e Excel",
+          "Monitorou operações em produção",
+          "Apoiou documentação e treinamentos",
+          "Atuou com ETL e SAP Integration Suite"
+        ]
+      },
+      "technologies": [
+        "SAP Concur",
+        "Oracle NetSuite",
+        "Dell Boomi",
+        "SAP BTP",
+        "SAP Integration Suite",
+        "Python",
+        "ETL",
+        "Quality Assurance"
+      ],
+      "evidenceIds": [
+        "evi-sap-migration",
+        "evi-integration-qa"
+      ],
+      "isCurrent": false
+    },
+    {
+      "id": "exp-sap-concur",
+      "company": "SAP",
+      "role": {
+        "en": "Concur Integration Technical Consultant",
+        "pt": "Consultor Técnico de Integração Concur"
+      },
+      "period": {
+        "en": "Previous Role",
+        "pt": "Cargo Anterior"
+      },
+      "location": {
+        "en": "Global",
+        "pt": "Global"
+      },
+      "summary": {
+        "en": "Managed and delivered end-to-end integration projects connecting SAP Concur with enterprise ERP environments.",
+        "pt": "Gerenciou e entregou projetos de integração de ponta a ponta conectando SAP Concur com ambientes ERP corporativos."
+      },
+      "responsibilities": {
+        "en": [
+          "Managed Concur and ERP integration projects",
+          "Worked from requirements and technical scoping through go-live and support",
+          "Configured, tested and supported integrations",
+          "Communicated with clients, sales teams and technical teams",
+          "Managed multiple projects simultaneously"
+        ],
+        "pt": [
+          "Gerenciou projetos de integração entre Concur e ERPs",
+          "Atuou desde o levantamento de requisitos e escopo técnico até go-live e suporte",
+          "Configurou, testou e prestou suporte a integrações",
+          "Comunicou-se com clientes, equipes de vendas e times técnicos",
+          "Gerenciou múltiplos projetos simultaneamente"
+        ]
+      },
+      "technologies": [
+        "SAP Concur",
+        "ERP Integrations",
+        "Technical Scoping",
+        "REST APIs",
+        "Project Delivery"
+      ],
+      "evidenceIds": [
+        "evi-concur-integrations"
+      ],
+      "isCurrent": false
+    },
+    {
+      "id": "exp-brsupply-integration",
+      "company": "BR Supply",
+      "role": {
+        "en": "Systems Integration Analyst",
+        "pt": "Analista de Integração de Sistemas"
+      },
+      "period": {
+        "en": "Previous Role",
+        "pt": "Cargo Anterior"
+      },
+      "location": {
+        "en": "Novo Hamburgo, RS, Brazil",
+        "pt": "Novo Hamburgo, RS, Brasil"
+      },
+      "summary": {
+        "en": "Implemented and supported enterprise web services and procurement portal integrations.",
+        "pt": "Implementou e sustentou serviços web corporativos e integrações de portais de suprimentos."
+      },
+      "responsibilities": {
+        "en": [
+          "SAP Ariba, Coupa and Oracle integrations",
+          "XML, JSON, SOAP and web services",
+          "Technical scoping and requirements analysis",
+          "Integration testing and documentation",
+          "Customer implementations",
+          "Project delivery from technical definition to go-live"
+        ],
+        "pt": [
+          "Integrações com SAP Ariba, Coupa e Oracle",
+          "XML, JSON, SOAP e serviços web",
+          "Escopo técnico e análise de requisitos",
+          "Testes de integração e documentação",
+          "Implantações em clientes",
+          "Entrega de projetos da definição técnica ao go-live"
+        ]
+      },
+      "technologies": [
+        "SAP Ariba",
+        "Coupa",
+        "Oracle",
+        "XML",
+        "JSON",
+        "SOAP",
+        "REST APIs"
+      ],
+      "evidenceIds": [
+        "evi-ariba-coupa"
+      ],
+      "isCurrent": false
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-career-evidence",
+      "title": {
+        "en": "Career Evidence - Open Portfolio & Resume Studio",
+        "pt": "Career Evidence - Estúdio Aberto de Portfólio e Currículo"
+      },
+      "shortDescription": {
+        "en": "Open-source, local-first bilingual portfolio & ATS resume studio built with React, TypeScript and Tailwind CSS.",
+        "pt": "Estúdio de portfólio bilíngue e currículo ATS de código aberto e local-first desenvolvido com React, TypeScript e Tailwind CSS."
+      },
+      "problem": {
+        "en": "Traditional portfolio tools lock professional data in closed SaaS platforms or require paid subscriptions and complex setups.",
+        "pt": "Ferramentas tradicionais de portfólio fecham dados profissionais em plataformas SaaS pagas ou exigem configurações complexas."
+      },
+      "approach": {
+        "en": "Created a lightweight, static, single-file structured profile system with browser-based editing, bilingual support and offline Markdown AI review package exports.",
+        "pt": "Criou um sistema de perfil estruturado leve, estático e de arquivo único com edição no navegador, suporte bilíngue e exportação de pacote de revisão por IA em Markdown."
+      },
+      "result": {
+        "en": "Enables engineers and analysts to publish a clean, evidence-backed portfolio and ATS resume easily hostable on Vercel.",
+        "pt": "Permite que engenheiros e analistas publiquem um portfólio limpo baseado em evidências e currículo ATS hospedável na Vercel."
+      },
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vite",
+        "Open Source"
+      ],
+      "repositoryUrl": "https://github.com/henriquecaruso-placeholder/career-evidence",
+      "liveUrl": "https://careerevidence.org",
+      "visibility": "public",
+      "featured": true,
+      "evidenceIds": [
+        "evi-ai-workflows"
+      ]
+    },
+    {
+      "id": "proj-ai-order-automation",
+      "title": {
+        "en": "AI-Powered Order Operations Automation",
+        "pt": "Automação de Operações de Pedidos com IA"
+      },
+      "shortDescription": {
+        "en": "Enterprise applied AI pipeline processing inbound B2B customer orders, documents and ERP integrations.",
+        "pt": "Pipeline de IA aplicada corporativa processando pedidos de clientes B2B, documentos e integrações ERP."
+      },
+      "problem": {
+        "en": "Incoming B2B purchase orders arrive in non-standard emails, PDFs, and portals, causing manual entry delays and potential order errors.",
+        "pt": "Pedidos de compra B2B chegam em e-mails, PDFs e portais não padronizados, causando atrasos de digitação manual e potenciais erros de pedido."
+      },
+      "approach": {
+        "en": "Built Python automation routines and applied AI routines to extract data, map line items, and validate rules against internal APIs and ERP databases.",
+        "pt": "Construiu rotinas de automação em Python e IA aplicada para extrair dados, mapear itens e validar regras com APIs internas e bancos ERP."
+      },
+      "result": {
+        "en": "Streamlined order processing time and improved accuracy across high-volume procurement channels.",
+        "pt": "Otimizou o tempo de processamento de pedidos e aumentou a precisão em canais de compras de grande volume."
+      },
+      "technologies": [
+        "Python",
+        "Applied AI",
+        "SQL",
+        "APIs",
+        "JSON",
+        "B2B Portals"
+      ],
+      "visibility": "case_study",
+      "featured": true,
+      "evidenceIds": [
+        "evi-ai-orders",
+        "evi-python-automation"
+      ]
+    },
+    {
+      "id": "proj-sap-migration-qa",
+      "title": {
+        "en": "Global Integration Migration Quality Assurance",
+        "pt": "Garantia de Qualidade na Migração Global de Integrações"
+      },
+      "shortDescription": {
+        "en": "Quality assurance and monitoring framework for 1,000+ enterprise integrations migration.",
+        "pt": "Framework de garantia de qualidade e monitoramento para migração de mais de 1.000 integrações corporativas."
+      },
+      "problem": {
+        "en": "Migrating a legacy ecosystem of over 1,000 integrations risked silent data discrepancies across ERPs and cloud services.",
+        "pt": "Migrar um ecossistema legado de mais de 1.000 integrações arriscava discrepâncias de dados entre ERPs e serviços na nuvem."
+      },
+      "approach": {
+        "en": "Developed automated validation scripts in Python and Excel to audit data payloads, monitor BTP error queues, and isolate root causes.",
+        "pt": "Desenvolveu scripts de validação automatizados em Python e Excel para auditar payloads, monitorar filas no BTP e isolar causas raiz."
+      },
+      "result": {
+        "en": "Ensured seamless transition quality across global teams for NetSuite, Concur, and Dell Boomi workflows.",
+        "pt": "Gantiu qualidade na transição entre equipes globais para fluxos de NetSuite, Concur e Dell Boomi."
+      },
+      "technologies": [
+        "SAP BTP",
+        "Dell Boomi",
+        "SAP Integration Suite",
+        "Python",
+        "Oracle NetSuite"
+      ],
+      "visibility": "case_study",
+      "featured": true,
+      "evidenceIds": [
+        "evi-sap-migration",
+        "evi-integration-qa"
+      ]
+    },
+    {
+      "id": "proj-b2b-procurement-gateway",
+      "title": {
+        "en": "Multi-Portal B2B Procurement Gateway",
+        "pt": "Gateway B2B de Suprimentos Multi-Portal"
+      },
+      "shortDescription": {
+        "en": "Unified integration connector handling XML, SOAP and REST interfaces for SAP Ariba and Coupa platforms.",
+        "pt": "Conector de integração unificado lidando com interfaces XML, SOAP e REST para plataformas SAP Ariba e Coupa."
+      },
+      "problem": {
+        "en": "Different corporate buyers utilized diverse B2B procurement portals with distinct web service standards and data formats.",
+        "pt": "Diferentes compradores corporativos utilizavam portais de compras com normas de web services e formatos distintos."
+      },
+      "approach": {
+        "en": "Designed modular integration flows transforming XML/SOAP/JSON payloads to bridge customer portals with internal backend ERPs.",
+        "pt": "Projetou fluxos de integração modulares transformando payloads XML/SOAP/JSON para conectar portais de clientes a ERPs internos."
+      },
+      "result": {
+        "en": "Accelerated customer go-live onboarding and stabilized production order feeds.",
+        "pt": "Acelerou o onboarding e go-live de novos clientes e estabilizou o fluxo de pedidos em produção."
+      },
+      "technologies": [
+        "SAP Ariba",
+        "Coupa",
+        "XML",
+        "SOAP",
+        "REST APIs",
+        "Web Services"
+      ],
+      "visibility": "case_study",
+      "featured": false,
+      "evidenceIds": [
+        "evi-ariba-coupa"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "crs-sap-integration-suite",
+      "name": {
+        "en": "SAP Integration Suite & Cloud Architecture",
+        "pt": "SAP Integration Suite e Arquitetura Cloud"
+      },
+      "issuer": "SAP Learning / OpenSAP",
+      "issueDate": "2023",
+      "credentialUrl": "https://learning.sap.com-placeholder",
+      "relatedSkills": [
+        "SAP Integration Suite",
+        "SAP BTP",
+        "Systems Integration",
+        "ETL"
+      ],
+      "description": {
+        "en": "Comprehensive study of cloud integration patterns, API management, message transformation and BTP integration flows.",
+        "pt": "Estudo abrangente de padrões de integração na nuvem, gestão de APIs, transformação de mensagens e fluxos de integração no BTP."
+      },
+      "featured": true
+    },
+    {
+      "id": "crs-python-applied-ai",
+      "name": {
+        "en": "Applied AI & Automation with Python",
+        "pt": "IA Aplicada e Automação com Python"
+      },
+      "issuer": "Specialized Tech Education",
+      "issueDate": "2024",
+      "credentialUrl": "https://example.com/credentials-placeholder",
+      "relatedSkills": [
+        "Artificial Intelligence",
+        "Applied AI",
+        "Python",
+        "Process Automation"
+      ],
+      "description": {
+        "en": "Focus on document processing, API connections, database automations and practical AI workflows for enterprise data.",
+        "pt": "Foco em processamento de documentos, conexões via API, automação de bancos de dados e fluxos práticos de IA para dados corporativos."
+      },
+      "featured": true
+    },
+    {
+      "id": "crs-concur-implementation",
+      "name": {
+        "en": "SAP Concur Integration & Configuration",
+        "pt": "Configuração e Integração SAP Concur"
+      },
+      "issuer": "SAP Concur Training",
+      "issueDate": "2022",
+      "credentialUrl": "https://concurtraining.com-placeholder",
+      "relatedSkills": [
+        "SAP Concur",
+        "Systems Integration",
+        "Technical Scoping"
+      ],
+      "description": {
+        "en": "Configuration of expense and invoice integrations between SAP Concur and third-party enterprise ERP systems.",
+        "pt": "Configuração de integrações de despesas e faturas entre SAP Concur e sistemas ERP corporativos."
+      },
+      "featured": true
+    },
+    {
+      "id": "crs-qa-testing",
+      "name": {
+        "en": "Software Quality Assurance & Integration Testing",
+        "pt": "Garantia de Qualidade de Software e Testes de Integração"
+      },
+      "issuer": "Quality Engineering Institute",
+      "issueDate": "2022",
+      "credentialUrl": "https://example.com/qa-placeholder",
+      "relatedSkills": [
+        "Quality Assurance",
+        "Software Testing",
+        "Root Cause Analysis"
+      ],
+      "description": {
+        "en": "Techniques for end-to-end integration testing, regression suites, error analysis and production incident prevention.",
+        "pt": "Técnicas para testes de integração de ponta a ponta, suítes de regressão, análise de erros e prevenção de incidentes em produção."
+      },
+      "featured": false
+    }
+  ],
+  "skillCategories": [
+    {
+      "id": "cat-ai-automation",
+      "name": {
+        "en": "AI & Process Automation",
+        "pt": "IA e Automação de Processos"
+      },
+      "skills": [
+        "Artificial Intelligence",
+        "Applied AI",
+        "Process Automation",
+        "Python",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "cat-integration-apis",
+      "name": {
+        "en": "Systems Integration & APIs",
+        "pt": "Integração de Sistemas e APIs"
+      },
+      "skills": [
+        "Systems Integration",
+        "API Integration",
+        "REST APIs",
+        "SOAP",
+        "XML",
+        "JSON",
+        "ETL",
+        "SQL"
+      ]
+    },
+    {
+      "id": "cat-enterprise-platforms",
+      "name": {
+        "en": "Enterprise Platforms & SAP",
+        "pt": "Plataformas Corporativas e SAP"
+      },
+      "skills": [
+        "SAP Integration Suite",
+        "SAP BTP",
+        "SAP Concur",
+        "Dell Boomi",
+        "SAP Ariba",
+        "Coupa"
+      ]
+    },
+    {
+      "id": "cat-qa-operations",
+      "name": {
+        "en": "Quality Assurance & Production Operations",
+        "pt": "Garantia de Qualidade e Operações de Produção"
+      },
+      "skills": [
+        "Software Testing",
+        "Quality Assurance",
+        "Production Support",
+        "Root Cause Analysis",
+        "Technical Documentation",
+        "Business Analysis",
+        "Git",
+        "GitHub"
+      ]
+    }
+  ],
+  "skillsList": [
+    "Artificial Intelligence",
+    "Applied AI",
+    "Process Automation",
+    "Systems Integration",
+    "Python",
+    "JavaScript",
+    "SQL",
+    "API Integration",
+    "REST APIs",
+    "XML",
+    "JSON",
+    "SOAP",
+    "ETL",
+    "SAP Integration Suite",
+    "SAP BTP",
+    "SAP Concur",
+    "Dell Boomi",
+    "SAP Ariba",
+    "Coupa",
+    "Git",
+    "GitHub",
+    "Software Testing",
+    "Quality Assurance",
+    "Production Support",
+    "Root Cause Analysis",
+    "Business Analysis",
+    "Technical Documentation"
+  ],
+  "evidence": [
+    {
+      "id": "evi-ai-orders",
+      "title": {
+        "en": "Applied AI in Corporate Order Operations",
+        "pt": "IA Aplicada em Operações de Pedidos Corporativos"
+      },
+      "description": {
+        "en": "Built and supported production routines extracting order data from inbound emails, PDFs, and B2B portals into ERP systems.",
+        "pt": "Construiu e sustentou rotinas em produção extraindo dados de pedidos de e-mails, PDFs e portais B2B para sistemas ERP."
+      },
+      "skillNames": [
+        "Artificial Intelligence",
+        "Applied AI",
+        "Process Automation",
+        "Python",
+        "API Integration"
+      ],
+      "relatedExperienceIds": [
+        "exp-brsupply-ai"
+      ],
+      "relatedProjectIds": [
+        "proj-ai-order-automation"
+      ],
+      "type": "ai"
+    },
+    {
+      "id": "evi-python-automation",
+      "title": {
+        "en": "Python Scripting for ETL & Verification",
+        "pt": "Scripts em Python para ETL e Verificação"
+      },
+      "description": {
+        "en": "Created automated data extraction, parsing, and excel validation tools during high-volume enterprise migrations.",
+        "pt": "Criou ferramentas automatizadas de extração, parsing e validação em excel durante migrações corporativas de alto volume."
+      },
+      "skillNames": [
+        "Python",
+        "Process Automation",
+        "ETL",
+        "SQL"
+      ],
+      "relatedExperienceIds": [
+        "exp-brsupply-ai",
+        "exp-sap-qa"
+      ],
+      "type": "automation"
+    },
+    {
+      "id": "evi-sap-migration",
+      "title": {
+        "en": "Migration of 1,000+ Cloud Integrations",
+        "pt": "Migração de Mais de 1.000 Integrações Cloud"
+      },
+      "description": {
+        "en": "Quality assurance and operational monitoring across SAP BTP, Dell Boomi, NetSuite, and Concur enterprise endpoints.",
+        "pt": "Garantia de qualidade e monitoramento operacional em endpoints corporativos de SAP BTP, Dell Boomi, NetSuite e Concur."
+      },
+      "skillNames": [
+        "SAP BTP",
+        "Dell Boomi",
+        "SAP Concur",
+        "SAP Integration Suite",
+        "Systems Integration"
+      ],
+      "relatedExperienceIds": [
+        "exp-sap-qa"
+      ],
+      "relatedProjectIds": [
+        "proj-sap-migration-qa"
+      ],
+      "type": "integration"
+    },
+    {
+      "id": "evi-integration-qa",
+      "title": {
+        "en": "Integration Quality Assurance & Error Root Cause Analysis",
+        "pt": "QA de Integração e Análise de Causa Raiz de Erros"
+      },
+      "description": {
+        "en": "Diagnosed production failures, audited payload structures, and collaborated with global teams to maintain uptime.",
+        "pt": "Diagnosticou falhas de produção, auditou estruturas de payload e colaborou com equipes globais para manter disponibilidade."
+      },
+      "skillNames": [
+        "Quality Assurance",
+        "Software Testing",
+        "Production Support",
+        "Root Cause Analysis"
+      ],
+      "relatedExperienceIds": [
+        "exp-sap-qa"
+      ],
+      "type": "quality"
+    },
+    {
+      "id": "evi-concur-integrations",
+      "title": {
+        "en": "End-to-End Concur ERP Projects",
+        "pt": "Projetos Concur-ERP de Ponta a Ponta"
+      },
+      "description": {
+        "en": "Scoped, configured, tested, and supported multi-client Concur expense and invoice implementations.",
+        "pt": "Mapeou, configurou, testou e sustentou implantações de despesas e faturas Concur para múltiplos clientes."
+      },
+      "skillNames": [
+        "SAP Concur",
+        "Systems Integration",
+        "Business Analysis",
+        "Technical Documentation"
+      ],
+      "relatedExperienceIds": [
+        "exp-sap-concur"
+      ],
+      "type": "integration"
+    },
+    {
+      "id": "evi-ariba-coupa",
+      "title": {
+        "en": "Procurement Portal Integrations (Ariba & Coupa)",
+        "pt": "Integrações de Portais de Compras (Ariba e Coupa)"
+      },
+      "description": {
+        "en": "Built and maintained web service interfaces transforming XML, JSON, and SOAP data feeds for customer go-lives.",
+        "pt": "Construiu e manteve interfaces de web services transformando dados XML, JSON e SOAP para go-lives de clientes."
+      },
+      "skillNames": [
+        "SAP Ariba",
+        "Coupa",
+        "XML",
+        "JSON",
+        "SOAP",
+        "REST APIs"
+      ],
+      "relatedExperienceIds": [
+        "exp-brsupply-integration"
+      ],
+      "relatedProjectIds": [
+        "proj-b2b-procurement-gateway"
+      ],
+      "type": "integration"
+    },
+    {
+      "id": "evi-ai-workflows",
+      "title": {
+        "en": "Open Source Career Evidence Architecture",
+        "pt": "Arquitetura Open Source do Career Evidence"
+      },
+      "skillNames": [
+        "Applied AI",
+        "Technical Documentation",
+        "Git",
+        "GitHub",
+        "JavaScript"
+      ],
+      "description": {
+        "en": "Designed a browser-based offline Markdown AI review package prompt and JSON profile validation engine.",
+        "pt": "Projetou um prompt de pacote de revisão por IA em Markdown offline e motor de validação de perfil JSON no navegador."
+      },
+      "relatedProjectIds": [
+        "proj-career-evidence"
+      ],
+      "type": "documentation"
+    }
+  ],
+  "writingPreferences": {
+    "tone": "Professional, direct, technical and evidence-backed without artificial buzzwords or exaggerated metrics",
+    "avoidInventions": true,
+    "preserveVoice": true
+  }
+}

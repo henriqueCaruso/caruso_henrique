@@ -1,0 +1,6 @@
+{
+  "name": "Career Evidence",
+  "description": "Open Portfolio & Resume Studio - Bilingual, local-first professional portfolio and ATS resume workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
